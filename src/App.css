@@ -1,0 +1,78 @@
+.app{
+    height: 100vh;
+    overflow: auto;
+
+    display: grid;
+    grid-template-rows: 50px auto 30px;
+}
+.app .header{
+    background: linear-gradient(240deg, #0B1026, #1B2A4A, #0EA5E9);
+    line-height: 50px;
+    font-size: 12pt;
+    font-weight: bold;
+    padding-left: 10px;
+    color: white;
+}
+.app .footer{
+    background: linear-gradient(240deg, #0B1026, #1B2A4A, #0EA5E9);
+    color: white;
+    line-height: 30px;
+    font-size: 8pt;
+    padding-left: 10px;
+}
+.app .section{
+    overflow: auto;
+}
+.app .section table{
+    width: 100%;
+    border-collapse: collapse;
+}
+.app .section table thead{
+    color: white;
+    background: linear-gradient(120deg, #16213E, #1F4068, #00C2FF)
+}
+.app .section table thead tr,
+.app .section table tbody tr
+{
+    height: 35px;
+}
+.app .section table tbody tr:nth-child(even){
+    background: whitesmoke;
+}
+.app .section table th,
+.app .section table td{
+    border: 1px solid gray;
+    padding: 0 5px;
+}
+.app .section table tbody tr td img {
+    height: 20px;
+    cursor: pointer;
+}
+.app .overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgb(0, 0, 0, 0.50);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.app .overlay .popup{
+    width: 600px;
+    height: 500px;
+    background: white;
+    border-radius: 10px;
+    padding: 10px;
+}
+.app .overlay .popup button{
+    float: right;
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+.app .overlay .popup p{
+    display: grid;
+    grid-template-columns: 150px auto;
+}
